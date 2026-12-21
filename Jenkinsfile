@@ -9,7 +9,7 @@ pipeline {
         )
         string(
             name: 'OPENWRT_VERSION',
-            defaultValue: 'v25.12.6',
+            defaultValue: 'v25.12.7',
             description: 'Tag OpenWrt'
         )
         string(

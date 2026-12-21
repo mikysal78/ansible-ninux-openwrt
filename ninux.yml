@@ -23,8 +23,8 @@
 # BUILD — Versione e organizzazione
 # -----------------------------------------------------------------------------
 
-# Tag OpenWrt da compilare (es. v25.12.6, v24.10.0, snapshot)
-openwrt_version: "v25.12.6"
+# Tag OpenWrt da compilare (es. v25.12.7; solo release stable, niente rc né snapshot)
+openwrt_version: "v25.12.7"
 
 # Organizzazione Ninux attiva — corrisponde a config/organizations/<org>/
 openwrt_org: "basilicata"
